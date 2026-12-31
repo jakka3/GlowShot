@@ -13,7 +13,7 @@
 
 ## Installation
 
-1. Download [GlowShot-1.0.exe](https://github.com/jakka3/GlowShot/releases/download/v1.0/GlowShot-1.0.exe).
+1. Download [GlowShot-1.1.exe](https://github.com/jakka3/GlowShot/releases/download/v1.1/GlowShot-1.1.exe).
 2. Move the executable to a folder where you want to keep it. GlowShot is **portable** and needs no installer.
 3. Double-click **GlowShot-1.0.exe** to open the launcher.
 4. To launch GlowShot automatically when you sign in, open **Settings → General** and turn on **Start with Windows**. GlowShot will start in the system tray.
