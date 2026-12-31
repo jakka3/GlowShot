@@ -41,8 +41,6 @@ Capture a region, window or monitor. Annotate a screenshot or trim a recording, 
 
 ## UI Preview
 
-Download **GlowShot-1.1.exe**, move it to a folder you want to keep and run it. No installer is needed. To start in the tray at sign-in, enable **Settings → General → Start with Windows**.
-
 | Launcher | Settings |
 | :---: | :---: |
 | ![Launcher showing recent captures and capture modes](media/launcher.png) | ![Settings showing the five categories and active theme](media/settings.png) |
