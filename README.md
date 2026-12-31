@@ -74,6 +74,6 @@ Windows N editions may need the Media Feature Pack for MP4 recording.
 - **Fixes.** The capture menu closes when text recognition fails or you exit the editor. Header alignment and logo hover behavior are fixed.
 - **Update notes.** See what changed on the first launch after an update, or reopen the notes beside the GitHub button in Settings.
 
-### 1.1
+### 1.0
 
 - **Initial release.**
