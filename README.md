@@ -10,6 +10,27 @@
   <a href="https://github.com/jakka3/GlowShot/releases">All releases</a>
 </p>
 
+
+## Installation
+
+1. Download [GlowShot-1.0.exe](https://github.com/jakka3/GlowShot/releases/download/v1.0/GlowShot-1.0.exe).
+2. Move the executable to a folder where you want to keep it. GlowShot is **portable** and needs no installer.
+3. Double-click **GlowShot-1.0.exe** to open the launcher.
+4. To launch GlowShot automatically when you sign in, open **Settings → General** and turn on **Start with Windows**. GlowShot will start in the system tray.
+
+Closing the launcher keeps your shortcuts active. Click the tray icon to reopen it, or choose **Exit GlowShot** in the launcher to quit.
+
+## Capture shortcuts
+
+| Action | Default shortcut |
+| --- | --- |
+| Select a region | `Ctrl + Shift + C` |
+| Capture the full monitor | `Ctrl + Shift + F` |
+| Capture a window | `Ctrl + Shift + W` |
+| Start or finish a recording | `Ctrl + Shift + V` |
+
+Change these in **Settings → Capture shortcuts**. In the launcher, right-click **Window** to set a delay or **Capture video** to switch between GIF and MP4.
+
 Capture a region, window or monitor. Annotate a screenshot or trim a recording, then copy it straight into a chat or save it to a file.
 
 | Ocean | Lava Lamp |
